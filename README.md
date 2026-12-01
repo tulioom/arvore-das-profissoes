@@ -22,13 +22,6 @@ Para cada pessoa, o diagrama mostra a **profissão** e a **atividade** que ela e
 - Organizar informações em níveis (gerações) de forma clara
 - Relacionar a história da minha família com as minhas metas de carreira
 
-## 📁 Estrutura do repositório
-
-```
-arvore-das-profissoes/
-├── arvore.png    # Imagem final da árvore
-└── README.md     # Este arquivo
-```
 
 ## 🔗 Links
 
